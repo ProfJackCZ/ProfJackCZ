@@ -38,7 +38,7 @@ Poke me on Discord: <code>proffo</code>. Bonus points for a cat picture.
 </td></tr>
 </table>
 
-<br><br>
+<br>
 
 <img align="left" src="spacer.svg" width="80" height="1" alt="">
 
