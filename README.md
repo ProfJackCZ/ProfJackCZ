@@ -33,7 +33,6 @@ Poke me on Discord: <code>proffo</code>. Bonus points for a cat picture.
 <summary>📁 old stuff</summary>
 &nbsp; &nbsp; ├─ <a href="https://old-blog.proffo.cz/">blog</a><br>
 &nbsp; &nbsp; ├─ <a href="http://craftlake.cz/">craftlake.cz</a><br>
-&nbsp; &nbsp; └─ <a href="http://zsdobrovice-disco.wz.cz/">zsdobrovice-disco.wz.cz</a>
 </details>
 </td></tr>
 </table>
