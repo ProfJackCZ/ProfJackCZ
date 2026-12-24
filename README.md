@@ -26,6 +26,7 @@ Poke me on Discord: <code>proffo</code>. Bonus points for a cat picture.
 <table align="left">
 <tr><th align="left"><img align="right" src="buttons.svg" width="64" height="24" alt="">📂 links&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>
 <tr><td>
+<picture><source media="(max-width: 600px)" srcset="stretch.svg"><img align="right" src="spacer.svg" alt=""></picture>
 ├─ <a href="https://www.youtube.com/@proffo_">YouTube</a><br>
 ├─ <a href="https://profjackcz.deviantart.com/gallery/">DeviantArt</a>
 <details>
@@ -34,11 +35,10 @@ Poke me on Discord: <code>proffo</code>. Bonus points for a cat picture.
 &nbsp; &nbsp; ├─ <a href="http://craftlake.cz/">craftlake.cz</a><br>
 &nbsp; &nbsp; └─ <a href="http://zsdobrovice-disco.wz.cz/">zsdobrovice-disco.wz.cz</a>
 </details>
-<picture><source media="(max-width: 600px)" srcset="stretch.svg"><img align="right" src="spacer.svg" alt=""></picture>
 </td></tr>
 </table>
 
-<br>
+<p><br></p>
 
 <img align="left" src="spacer.svg" width="80" height="1" alt="">
 
